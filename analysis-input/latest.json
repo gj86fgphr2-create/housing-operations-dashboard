@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-30T13:01:27.548133+08:00",
+  "generatedAt": "2026-11-30T14:01:24.629401+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-11-30",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 678,
-    "occupied": 613,
+    "occupied": 612,
     "comprehensive": 623,
-    "vacancy": 65,
-    "rentableVacancy": 54,
+    "vacancy": 66,
+    "rentableVacancy": 55,
     "unrentableVacancy": 11,
-    "occupancyRate": 0.9041297935103245,
+    "occupancyRate": 0.9026548672566371,
     "comprehensiveRate": 0.9188790560471977
   },
   "riskSignals": {
-    "lockCount": 5,
+    "lockCount": 4,
     "preorderCount": 3,
-    "moveInCount": 7,
+    "moveInCount": 8,
     "mappedUnknownCount": 0
   },
   "validation": {
@@ -24,26 +24,26 @@
     "reconciliation": {
       "lockMonitoring": {
         "field": "锁房备注",
-        "sourceCount": 5,
-        "dashboardCount": 5,
+        "sourceCount": 4,
+        "dashboardCount": 4,
         "ok": true
       },
       "vacancyMonitoring": {
         "field": "状态",
-        "sourceRentableCount": 54,
+        "sourceRentableCount": 55,
         "sourceUnrentableCount": 11,
         "sourceMappedUnknownCount": 0,
-        "dashboardRentableCount": 54,
+        "dashboardRentableCount": 55,
         "dashboardUnrentableCount": 11,
-        "dashboardVacancyCount": 65,
+        "dashboardVacancyCount": 66,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
       },
       "comprehensiveMonitoring": {
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
-        "occupiedCount": 613,
+        "occupiedCount": 612,
         "preorderCount": 3,
-        "moveInCount": 7,
+        "moveInCount": 8,
         "dashboardComprehensiveCount": 623,
         "ok": true
       }
@@ -51,9 +51,9 @@
   },
   "performance": {
     "currentMonth": {
-      "newCount": 81,
-      "renewalCount": 44,
-      "actualCheckoutCount": 117,
+      "newCount": 82,
+      "renewalCount": 45,
+      "actualCheckoutCount": 118,
       "checkoutRenewalCount": 48
     },
     "previousMonth": {
@@ -131,12 +131,12 @@
       },
       {
         "date": "2026-11-30",
-        "newCount": 1,
-        "newRevenue": 888.0,
-        "renewalCount": 0,
-        "renewalRevenue": 0.0,
+        "newCount": 2,
+        "newRevenue": 2287.0,
+        "renewalCount": 1,
+        "renewalRevenue": 750.0,
         "otherCount": 0,
-        "actualCheckoutCount": 1,
+        "actualCheckoutCount": 2,
         "reservationCount": 0,
         "reservationRevenue": 0.0
       }
@@ -145,7 +145,7 @@
       {
         "name": "北亭项目",
         "newCount": 7,
-        "renewalCount": 6,
+        "renewalCount": 7,
         "otherCount": 0,
         "actualCheckoutCount": 11
       },
@@ -159,20 +159,20 @@
       {
         "name": "北亭整体项目",
         "newCount": 7,
-        "renewalCount": 4,
+        "renewalCount": 5,
         "otherCount": 0,
         "actualCheckoutCount": 10
       },
       {
         "name": "小谷围项目",
-        "newCount": 4,
+        "newCount": 5,
         "renewalCount": 3,
         "otherCount": 0,
-        "actualCheckoutCount": 7
+        "actualCheckoutCount": 8
       },
       {
         "name": "北亭研寓项目",
-        "newCount": 4,
+        "newCount": 5,
         "renewalCount": 3,
         "otherCount": 0,
         "actualCheckoutCount": 7
@@ -182,7 +182,7 @@
         "newCount": 0,
         "renewalCount": 0,
         "otherCount": 0,
-        "actualCheckoutCount": 0
+        "actualCheckoutCount": 1
       },
       {
         "name": "公司自持项目",
@@ -249,17 +249,17 @@
       }
     ],
     "items": {
-      "new": 1,
-      "renewal": 0,
-      "actualCheckout": 1,
+      "new": 2,
+      "renewal": 1,
+      "actualCheckout": 2,
       "reservation": 0
     }
   },
   "today": {
     "date": "2026-11-30",
-    "newCount": 1,
-    "renewalCount": 0,
-    "actualCheckoutCount": 1,
+    "newCount": 2,
+    "renewalCount": 1,
+    "actualCheckoutCount": 2,
     "reservationCount": 0
   }
 }
