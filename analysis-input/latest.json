@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-01T15:01:35.834124+08:00",
+  "generatedAt": "2026-12-01T16:01:35.923510+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-01",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 676,
-    "occupied": 616,
-    "comprehensive": 623,
-    "vacancy": 60,
-    "rentableVacancy": 49,
-    "unrentableVacancy": 11,
-    "occupancyRate": 0.9112426035502958,
-    "comprehensiveRate": 0.9215976331360947
+    "occupied": 614,
+    "comprehensive": 622,
+    "vacancy": 62,
+    "rentableVacancy": 50,
+    "unrentableVacancy": 12,
+    "occupancyRate": 0.908284023668639,
+    "comprehensiveRate": 0.9201183431952663
   },
   "riskSignals": {
     "lockCount": 6,
     "preorderCount": 3,
-    "moveInCount": 4,
+    "moveInCount": 5,
     "mappedUnknownCount": 0
   },
   "validation": {
@@ -30,36 +30,36 @@
       },
       "vacancyMonitoring": {
         "field": "状态",
-        "sourceRentableCount": 49,
-        "sourceUnrentableCount": 11,
+        "sourceRentableCount": 50,
+        "sourceUnrentableCount": 12,
         "sourceMappedUnknownCount": 0,
-        "dashboardRentableCount": 49,
-        "dashboardUnrentableCount": 11,
-        "dashboardVacancyCount": 60,
+        "dashboardRentableCount": 50,
+        "dashboardUnrentableCount": 12,
+        "dashboardVacancyCount": 62,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
       },
       "comprehensiveMonitoring": {
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
-        "occupiedCount": 616,
+        "occupiedCount": 614,
         "preorderCount": 3,
-        "moveInCount": 4,
-        "dashboardComprehensiveCount": 623,
+        "moveInCount": 5,
+        "dashboardComprehensiveCount": 622,
         "ok": true
       }
     }
   },
   "performance": {
     "currentMonth": {
-      "newCount": 5,
+      "newCount": 6,
       "renewalCount": 5,
-      "actualCheckoutCount": 6,
+      "actualCheckoutCount": 7,
       "checkoutRenewalCount": 0
     },
     "previousMonth": {
       "newCount": 86,
       "renewalCount": 53,
-      "actualCheckoutCount": 131,
+      "actualCheckoutCount": 132,
       "checkoutRenewalCount": 58
     },
     "last7Days": [
@@ -125,18 +125,18 @@
         "renewalCount": 9,
         "renewalRevenue": 40945.0,
         "otherCount": 0,
-        "actualCheckoutCount": 15,
+        "actualCheckoutCount": 16,
         "reservationCount": 1,
         "reservationRevenue": 900.0
       },
       {
         "date": "2026-12-01",
-        "newCount": 5,
-        "newRevenue": 9885.0,
+        "newCount": 6,
+        "newRevenue": 13479.0,
         "renewalCount": 5,
         "renewalRevenue": 20466.800000000003,
         "otherCount": 0,
-        "actualCheckoutCount": 6,
+        "actualCheckoutCount": 7,
         "reservationCount": 0,
         "reservationRevenue": 0.0
       }
@@ -144,7 +144,7 @@
     "projects": [
       {
         "name": "北亭项目",
-        "newCount": 9,
+        "newCount": 10,
         "renewalCount": 8,
         "otherCount": 0,
         "actualCheckoutCount": 14
@@ -158,7 +158,7 @@
       },
       {
         "name": "北亭整体项目",
-        "newCount": 9,
+        "newCount": 10,
         "renewalCount": 7,
         "otherCount": 0,
         "actualCheckoutCount": 12
@@ -168,7 +168,7 @@
         "newCount": 6,
         "renewalCount": 12,
         "otherCount": 0,
-        "actualCheckoutCount": 18
+        "actualCheckoutCount": 19
       },
       {
         "name": "北亭研寓项目",
@@ -182,14 +182,14 @@
         "newCount": 1,
         "renewalCount": 3,
         "otherCount": 0,
-        "actualCheckoutCount": 7
+        "actualCheckoutCount": 8
       },
       {
         "name": "公司自持项目",
         "newCount": 6,
         "renewalCount": 3,
         "otherCount": 0,
-        "actualCheckoutCount": 5
+        "actualCheckoutCount": 6
       },
       {
         "name": "小筑项目",
@@ -249,17 +249,17 @@
       }
     ],
     "items": {
-      "new": 5,
+      "new": 6,
       "renewal": 5,
-      "actualCheckout": 6,
+      "actualCheckout": 7,
       "reservation": 0
     }
   },
   "today": {
     "date": "2026-12-01",
-    "newCount": 5,
+    "newCount": 6,
     "renewalCount": 5,
-    "actualCheckoutCount": 6,
+    "actualCheckoutCount": 7,
     "reservationCount": 0
   }
 }
