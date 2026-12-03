@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-03T11:01:19.959361+08:00",
+  "generatedAt": "2026-12-03T12:01:38.633300+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-03",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 676,
     "occupied": 617,
-    "comprehensive": 621,
+    "comprehensive": 622,
     "vacancy": 59,
     "rentableVacancy": 54,
     "unrentableVacancy": 5,
     "occupancyRate": 0.9127218934911243,
-    "comprehensiveRate": 0.9186390532544378
+    "comprehensiveRate": 0.9201183431952663
   },
   "riskSignals": {
     "lockCount": 1,
     "preorderCount": 2,
-    "moveInCount": 2,
+    "moveInCount": 3,
     "mappedUnknownCount": 0
   },
   "validation": {
@@ -43,15 +43,15 @@
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
         "occupiedCount": 617,
         "preorderCount": 2,
-        "moveInCount": 2,
-        "dashboardComprehensiveCount": 621,
+        "moveInCount": 3,
+        "dashboardComprehensiveCount": 622,
         "ok": true
       }
     }
   },
   "performance": {
     "currentMonth": {
-      "newCount": 12,
+      "newCount": 13,
       "renewalCount": 15,
       "actualCheckoutCount": 18,
       "checkoutRenewalCount": 5
@@ -131,8 +131,8 @@
       },
       {
         "date": "2026-12-03",
-        "newCount": 0,
-        "newRevenue": 0.0,
+        "newCount": 1,
+        "newRevenue": 888.0,
         "renewalCount": 0,
         "renewalRevenue": 0.0,
         "otherCount": 0,
@@ -186,7 +186,7 @@
       },
       {
         "name": "公司自持项目",
-        "newCount": 6,
+        "newCount": 7,
         "renewalCount": 8,
         "otherCount": 0,
         "actualCheckoutCount": 5
@@ -249,7 +249,7 @@
       }
     ],
     "items": {
-      "new": 0,
+      "new": 1,
       "renewal": 0,
       "actualCheckout": 2,
       "reservation": 0
@@ -257,7 +257,7 @@
   },
   "today": {
     "date": "2026-12-03",
-    "newCount": 0,
+    "newCount": 1,
     "renewalCount": 0,
     "actualCheckoutCount": 2,
     "reservationCount": 0
