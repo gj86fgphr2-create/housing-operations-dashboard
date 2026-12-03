@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:01:39.469325+08:00",
+  "generatedAt": "2026-12-04T02:01:06.258515+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-04",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -14,7 +14,7 @@
     "comprehensiveRate": 0.9152046783625731
   },
   "riskSignals": {
-    "lockCount": 2,
+    "lockCount": 1,
     "preorderCount": 3,
     "moveInCount": 2,
     "mappedUnknownCount": 0
@@ -24,8 +24,8 @@
     "reconciliation": {
       "lockMonitoring": {
         "field": "锁房备注",
-        "sourceCount": 2,
-        "dashboardCount": 2,
+        "sourceCount": 1,
+        "dashboardCount": 1,
         "ok": true
       },
       "vacancyMonitoring": {
