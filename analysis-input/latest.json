@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-06T00:01:12.280023+08:00",
+  "generatedAt": "2026-12-06T01:01:28.212840+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-06",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 684,
-    "occupied": 617,
+    "occupied": 619,
     "comprehensive": 626,
-    "vacancy": 67,
+    "vacancy": 65,
     "rentableVacancy": 55,
-    "unrentableVacancy": 12,
-    "occupancyRate": 0.902046783625731,
+    "unrentableVacancy": 10,
+    "occupancyRate": 0.9049707602339181,
     "comprehensiveRate": 0.9152046783625731
   },
   "riskSignals": {
     "lockCount": 11,
     "preorderCount": 4,
-    "moveInCount": 5,
+    "moveInCount": 3,
     "mappedUnknownCount": 0
   },
   "validation": {
@@ -31,19 +31,19 @@
       "vacancyMonitoring": {
         "field": "状态",
         "sourceRentableCount": 55,
-        "sourceUnrentableCount": 12,
+        "sourceUnrentableCount": 10,
         "sourceMappedUnknownCount": 0,
         "dashboardRentableCount": 55,
-        "dashboardUnrentableCount": 12,
-        "dashboardVacancyCount": 67,
+        "dashboardUnrentableCount": 10,
+        "dashboardVacancyCount": 65,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
       },
       "comprehensiveMonitoring": {
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
-        "occupiedCount": 617,
+        "occupiedCount": 619,
         "preorderCount": 4,
-        "moveInCount": 5,
+        "moveInCount": 3,
         "dashboardComprehensiveCount": 626,
         "ok": true
       }
@@ -53,8 +53,8 @@
     "currentMonth": {
       "newCount": 26,
       "renewalCount": 21,
-      "actualCheckoutCount": 38,
-      "checkoutRenewalCount": 13
+      "actualCheckoutCount": 40,
+      "checkoutRenewalCount": 15
     },
     "previousMonth": {
       "newCount": 86,
@@ -125,7 +125,7 @@
         "renewalCount": 2,
         "renewalRevenue": 4499.0,
         "otherCount": 1,
-        "actualCheckoutCount": 9,
+        "actualCheckoutCount": 11,
         "reservationCount": 1,
         "reservationRevenue": 888.0
       },
@@ -189,7 +189,7 @@
         "newCount": 7,
         "renewalCount": 8,
         "otherCount": 0,
-        "actualCheckoutCount": 8
+        "actualCheckoutCount": 9
       },
       {
         "name": "小筑项目",
@@ -238,7 +238,7 @@
         "newCount": 0,
         "renewalCount": 0,
         "otherCount": 0,
-        "actualCheckoutCount": 0
+        "actualCheckoutCount": 1
       },
       {
         "name": "城北小筑09座独立项目",
