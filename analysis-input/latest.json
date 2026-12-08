@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:01:43.799086+08:00",
+  "generatedAt": "2026-12-09T01:02:02.700312+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-09",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -53,8 +53,8 @@
     "currentMonth": {
       "newCount": 39,
       "renewalCount": 28,
-      "actualCheckoutCount": 52,
-      "checkoutRenewalCount": 19
+      "actualCheckoutCount": 54,
+      "checkoutRenewalCount": 21
     },
     "previousMonth": {
       "newCount": 86,
@@ -125,7 +125,7 @@
         "renewalCount": 3,
         "renewalRevenue": 5850.0,
         "otherCount": 0,
-        "actualCheckoutCount": 2,
+        "actualCheckoutCount": 4,
         "reservationCount": 1,
         "reservationRevenue": 888.0
       },
@@ -147,7 +147,7 @@
         "newCount": 7,
         "renewalCount": 6,
         "otherCount": 0,
-        "actualCheckoutCount": 14
+        "actualCheckoutCount": 15
       },
       {
         "name": "北亭初期项目",
@@ -161,7 +161,7 @@
         "newCount": 7,
         "renewalCount": 6,
         "otherCount": 0,
-        "actualCheckoutCount": 12
+        "actualCheckoutCount": 13
       },
       {
         "name": "小谷围项目",
@@ -189,7 +189,7 @@
         "newCount": 6,
         "renewalCount": 2,
         "otherCount": 0,
-        "actualCheckoutCount": 6
+        "actualCheckoutCount": 7
       },
       {
         "name": "小筑项目",
