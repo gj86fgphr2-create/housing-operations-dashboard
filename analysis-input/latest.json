@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:01:42.053664+08:00",
+  "generatedAt": "2026-12-12T12:01:52.775166+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-12",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -14,7 +14,7 @@
     "comprehensiveRate": 0.9298245614035088
   },
   "riskSignals": {
-    "lockCount": 7,
+    "lockCount": 8,
     "preorderCount": 11,
     "moveInCount": 2,
     "mappedUnknownCount": 0
@@ -24,8 +24,8 @@
     "reconciliation": {
       "lockMonitoring": {
         "field": "锁房备注",
-        "sourceCount": 7,
-        "dashboardCount": 7,
+        "sourceCount": 8,
+        "dashboardCount": 8,
         "ok": true
       },
       "vacancyMonitoring": {
@@ -52,7 +52,7 @@
   "performance": {
     "currentMonth": {
       "newCount": 43,
-      "renewalCount": 38,
+      "renewalCount": 39,
       "actualCheckoutCount": 72,
       "checkoutRenewalCount": 32
     },
@@ -122,8 +122,8 @@
         "date": "2026-12-11",
         "newCount": 1,
         "newRevenue": 4009.3,
-        "renewalCount": 3,
-        "renewalRevenue": 3267.33,
+        "renewalCount": 4,
+        "renewalRevenue": 4367.33,
         "otherCount": 0,
         "actualCheckoutCount": 7,
         "reservationCount": 2,
@@ -145,7 +145,7 @@
       {
         "name": "北亭项目",
         "newCount": 5,
-        "renewalCount": 4,
+        "renewalCount": 5,
         "otherCount": 0,
         "actualCheckoutCount": 11
       },
@@ -159,7 +159,7 @@
       {
         "name": "北亭整体项目",
         "newCount": 5,
-        "renewalCount": 4,
+        "renewalCount": 5,
         "otherCount": 0,
         "actualCheckoutCount": 11
       },
