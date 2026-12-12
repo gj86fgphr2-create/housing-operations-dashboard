@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-12T15:02:28.165169+08:00",
+  "generatedAt": "2026-12-12T16:00:56.274584+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-12",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 684,
     "occupied": 621,
-    "comprehensive": 634,
+    "comprehensive": 635,
     "vacancy": 63,
     "rentableVacancy": 46,
     "unrentableVacancy": 17,
     "occupancyRate": 0.9078947368421053,
-    "comprehensiveRate": 0.9269005847953217
+    "comprehensiveRate": 0.9283625730994152
   },
   "riskSignals": {
     "lockCount": 8,
-    "preorderCount": 11,
+    "preorderCount": 12,
     "moveInCount": 2,
     "mappedUnknownCount": 0
   },
@@ -42,9 +42,9 @@
       "comprehensiveMonitoring": {
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
         "occupiedCount": 621,
-        "preorderCount": 11,
+        "preorderCount": 12,
         "moveInCount": 2,
-        "dashboardComprehensiveCount": 634,
+        "dashboardComprehensiveCount": 635,
         "ok": true
       }
     }
@@ -137,8 +137,8 @@
         "renewalRevenue": 0.0,
         "otherCount": 0,
         "actualCheckoutCount": 2,
-        "reservationCount": 0,
-        "reservationRevenue": 0.0
+        "reservationCount": 1,
+        "reservationRevenue": 999.0
       }
     ],
     "projects": [
@@ -252,7 +252,7 @@
       "new": 0,
       "renewal": 0,
       "actualCheckout": 2,
-      "reservation": 0
+      "reservation": 1
     }
   },
   "today": {
@@ -260,6 +260,6 @@
     "newCount": 0,
     "renewalCount": 0,
     "actualCheckoutCount": 2,
-    "reservationCount": 0
+    "reservationCount": 1
   }
 }
