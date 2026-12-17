@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-17T12:02:35.888314+08:00",
+  "generatedAt": "2026-12-17T15:46:31.016163+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-17",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
   "overview": {
     "rooms": 684,
-    "occupied": 629,
-    "comprehensive": 647,
-    "vacancy": 55,
-    "rentableVacancy": 23,
-    "unrentableVacancy": 32,
-    "occupancyRate": 0.9195906432748538,
-    "comprehensiveRate": 0.945906432748538
+    "occupied": 624,
+    "comprehensive": 645,
+    "vacancy": 60,
+    "rentableVacancy": 24,
+    "unrentableVacancy": 36,
+    "occupancyRate": 0.9122807017543859,
+    "comprehensiveRate": 0.9429824561403509
   },
   "riskSignals": {
-    "lockCount": 34,
-    "preorderCount": 14,
-    "moveInCount": 4,
+    "lockCount": 35,
+    "preorderCount": 15,
+    "moveInCount": 6,
     "mappedUnknownCount": 0
   },
   "validation": {
@@ -24,36 +24,36 @@
     "reconciliation": {
       "lockMonitoring": {
         "field": "锁房备注",
-        "sourceCount": 34,
-        "dashboardCount": 34,
+        "sourceCount": 35,
+        "dashboardCount": 35,
         "ok": true
       },
       "vacancyMonitoring": {
         "field": "状态",
-        "sourceRentableCount": 23,
-        "sourceUnrentableCount": 32,
+        "sourceRentableCount": 24,
+        "sourceUnrentableCount": 36,
         "sourceMappedUnknownCount": 0,
-        "dashboardRentableCount": 23,
-        "dashboardUnrentableCount": 32,
-        "dashboardVacancyCount": 55,
+        "dashboardRentableCount": 24,
+        "dashboardUnrentableCount": 36,
+        "dashboardVacancyCount": 60,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
       },
       "comprehensiveMonitoring": {
         "definition": "在租中/已出租+空房不可租中的已预订和将搬入",
-        "occupiedCount": 629,
-        "preorderCount": 14,
-        "moveInCount": 4,
-        "dashboardComprehensiveCount": 647,
+        "occupiedCount": 624,
+        "preorderCount": 15,
+        "moveInCount": 6,
+        "dashboardComprehensiveCount": 645,
         "ok": true
       }
     }
   },
   "performance": {
     "currentMonth": {
-      "newCount": 64,
+      "newCount": 65,
       "renewalCount": 62,
-      "actualCheckoutCount": 104,
+      "actualCheckoutCount": 108,
       "checkoutRenewalCount": 51
     },
     "previousMonth": {
@@ -112,7 +112,7 @@
         "newCount": 7,
         "newRevenue": 33702.5,
         "renewalCount": 6,
-        "renewalRevenue": 4155.3,
+        "renewalRevenue": 4195.3,
         "otherCount": 0,
         "actualCheckoutCount": 5,
         "reservationCount": 2,
@@ -131,14 +131,14 @@
       },
       {
         "date": "2026-12-17",
-        "newCount": 0,
-        "newRevenue": 0.0,
+        "newCount": 1,
+        "newRevenue": 970.0,
         "renewalCount": 1,
         "renewalRevenue": 1998.0,
-        "otherCount": 0,
-        "actualCheckoutCount": 1,
-        "reservationCount": 0,
-        "reservationRevenue": 0.0
+        "otherCount": 1,
+        "actualCheckoutCount": 5,
+        "reservationCount": 1,
+        "reservationRevenue": 999.0
       }
     ],
     "projects": [
@@ -146,8 +146,8 @@
         "name": "北亭项目",
         "newCount": 6,
         "renewalCount": 12,
-        "otherCount": 1,
-        "actualCheckoutCount": 15
+        "otherCount": 2,
+        "actualCheckoutCount": 16
       },
       {
         "name": "北亭初期项目",
@@ -160,15 +160,15 @@
         "name": "北亭整体项目",
         "newCount": 6,
         "renewalCount": 10,
-        "otherCount": 1,
-        "actualCheckoutCount": 15
+        "otherCount": 2,
+        "actualCheckoutCount": 16
       },
       {
         "name": "小谷围项目",
         "newCount": 10,
         "renewalCount": 7,
         "otherCount": 1,
-        "actualCheckoutCount": 14
+        "actualCheckoutCount": 15
       },
       {
         "name": "北亭研寓项目",
@@ -182,14 +182,14 @@
         "newCount": 6,
         "renewalCount": 2,
         "otherCount": 1,
-        "actualCheckoutCount": 8
+        "actualCheckoutCount": 9
       },
       {
         "name": "公司自持项目",
-        "newCount": 1,
+        "newCount": 2,
         "renewalCount": 6,
         "otherCount": 0,
-        "actualCheckoutCount": 7
+        "actualCheckoutCount": 9
       },
       {
         "name": "小筑项目",
@@ -249,17 +249,17 @@
       }
     ],
     "items": {
-      "new": 0,
+      "new": 1,
       "renewal": 1,
-      "actualCheckout": 1,
-      "reservation": 0
+      "actualCheckout": 5,
+      "reservation": 1
     }
   },
   "today": {
     "date": "2026-12-17",
-    "newCount": 0,
+    "newCount": 1,
     "renewalCount": 1,
-    "actualCheckoutCount": 1,
-    "reservationCount": 0
+    "actualCheckoutCount": 5,
+    "reservationCount": 1
   }
 }
