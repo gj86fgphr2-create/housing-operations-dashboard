@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -42,4 +42,33 @@ jobs:
 
       - name: Deploy GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait for Pages artifact availability
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 25
+
+      - name: Retry deployment with a fresh artifact
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          name: github-pages-retry
+          path: public
+
+      - name: Deploy verified site again
+        id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-retry
+
+      - name: Verify published dashboard matches the validated file
+        env:
+          PAGE_URL: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsSL --max-time 20 "${PAGE_URL}?v=${GITHUB_SHA}-${attempt}" -o /tmp/online.html && cmp -s public/index.html /tmp/online.html; then exit 0; fi
+            sleep 10
+          done
+          exit 1
