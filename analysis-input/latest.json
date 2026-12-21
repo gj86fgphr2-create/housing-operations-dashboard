@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:04:16.834225+08:00",
+  "generatedAt": "2026-12-21T11:02:07.518279+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-21",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -8,13 +8,13 @@
     "occupied": 625,
     "comprehensive": 642,
     "vacancy": 59,
-    "rentableVacancy": 40,
-    "unrentableVacancy": 19,
+    "rentableVacancy": 39,
+    "unrentableVacancy": 20,
     "occupancyRate": 0.9137426900584795,
     "comprehensiveRate": 0.9385964912280702
   },
   "riskSignals": {
-    "lockCount": 10,
+    "lockCount": 11,
     "preorderCount": 15,
     "moveInCount": 2,
     "mappedUnknownCount": 0
@@ -24,17 +24,17 @@
     "reconciliation": {
       "lockMonitoring": {
         "field": "锁房备注",
-        "sourceCount": 10,
-        "dashboardCount": 10,
+        "sourceCount": 11,
+        "dashboardCount": 11,
         "ok": true
       },
       "vacancyMonitoring": {
         "field": "状态",
-        "sourceRentableCount": 40,
-        "sourceUnrentableCount": 19,
+        "sourceRentableCount": 39,
+        "sourceUnrentableCount": 20,
         "sourceMappedUnknownCount": 0,
-        "dashboardRentableCount": 40,
-        "dashboardUnrentableCount": 19,
+        "dashboardRentableCount": 39,
+        "dashboardUnrentableCount": 20,
         "dashboardVacancyCount": 59,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
