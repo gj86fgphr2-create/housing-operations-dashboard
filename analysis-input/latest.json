@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:16:51.885092+08:00",
+  "generatedAt": "2026-12-25T17:02:50.352517+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-25",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -8,8 +8,8 @@
     "occupied": 605,
     "comprehensive": 635,
     "vacancy": 79,
-    "rentableVacancy": 44,
-    "unrentableVacancy": 35,
+    "rentableVacancy": 43,
+    "unrentableVacancy": 36,
     "occupancyRate": 0.8845029239766082,
     "comprehensiveRate": 0.9283625730994152
   },
@@ -30,11 +30,11 @@
       },
       "vacancyMonitoring": {
         "field": "状态",
-        "sourceRentableCount": 44,
-        "sourceUnrentableCount": 35,
+        "sourceRentableCount": 43,
+        "sourceUnrentableCount": 36,
         "sourceMappedUnknownCount": 1,
-        "dashboardRentableCount": 44,
-        "dashboardUnrentableCount": 35,
+        "dashboardRentableCount": 43,
+        "dashboardUnrentableCount": 36,
         "dashboardVacancyCount": 79,
         "mapping": "未知状态计入空房不可租中的其他锁房",
         "ok": true
@@ -51,7 +51,7 @@
   },
   "performance": {
     "currentMonth": {
-      "newCount": 90,
+      "newCount": 89,
       "renewalCount": 89,
       "actualCheckoutCount": 179,
       "checkoutRenewalCount": 77
@@ -120,11 +120,11 @@
       },
       {
         "date": "2026-12-24",
-        "newCount": 6,
-        "newRevenue": 14977.8,
+        "newCount": 5,
+        "newRevenue": 14149.0,
         "renewalCount": 4,
         "renewalRevenue": 9774.14,
-        "otherCount": 0,
+        "otherCount": 1,
         "actualCheckoutCount": 16,
         "reservationCount": 2,
         "reservationRevenue": 2058.0
@@ -165,9 +165,9 @@
       },
       {
         "name": "小谷围项目",
-        "newCount": 8,
+        "newCount": 7,
         "renewalCount": 7,
-        "otherCount": 0,
+        "otherCount": 1,
         "actualCheckoutCount": 20
       },
       {
@@ -179,9 +179,9 @@
       },
       {
         "name": "南亭研寓项目",
-        "newCount": 7,
+        "newCount": 6,
         "renewalCount": 7,
-        "otherCount": 0,
+        "otherCount": 1,
         "actualCheckoutCount": 15
       },
       {
