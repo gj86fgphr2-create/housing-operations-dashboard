@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:01:55.817891+08:00",
+  "generatedAt": "2026-12-26T03:02:02.927858+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-26",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -52,9 +52,9 @@
   "performance": {
     "currentMonth": {
       "newCount": 92,
-      "renewalCount": 89,
-      "actualCheckoutCount": 182,
-      "checkoutRenewalCount": 79
+      "renewalCount": 90,
+      "actualCheckoutCount": 183,
+      "checkoutRenewalCount": 80
     },
     "previousMonth": {
       "newCount": 86,
@@ -125,7 +125,7 @@
         "renewalCount": 2,
         "renewalRevenue": 11661.0,
         "otherCount": 1,
-        "actualCheckoutCount": 4,
+        "actualCheckoutCount": 5,
         "reservationCount": 2,
         "reservationRevenue": 1265.0
       },
@@ -133,8 +133,8 @@
         "date": "2026-12-26",
         "newCount": 0,
         "newRevenue": 0.0,
-        "renewalCount": 0,
-        "renewalRevenue": 0.0,
+        "renewalCount": 1,
+        "renewalRevenue": 800.0,
         "otherCount": 0,
         "actualCheckoutCount": 0,
         "reservationCount": 0,
@@ -194,16 +194,16 @@
       {
         "name": "小筑项目",
         "newCount": 1,
-        "renewalCount": 4,
+        "renewalCount": 5,
         "otherCount": 0,
-        "actualCheckoutCount": 8
+        "actualCheckoutCount": 9
       },
       {
         "name": "城北小筑A",
         "newCount": 1,
-        "renewalCount": 3,
+        "renewalCount": 4,
         "otherCount": 0,
-        "actualCheckoutCount": 6
+        "actualCheckoutCount": 7
       },
       {
         "name": "城北小筑B",
@@ -250,7 +250,7 @@
     ],
     "items": {
       "new": 0,
-      "renewal": 0,
+      "renewal": 1,
       "actualCheckout": 0,
       "reservation": 0
     }
@@ -258,7 +258,7 @@
   "today": {
     "date": "2026-12-26",
     "newCount": 0,
-    "renewalCount": 0,
+    "renewalCount": 1,
     "actualCheckoutCount": 0,
     "reservationCount": 0
   }
