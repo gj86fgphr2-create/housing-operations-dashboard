@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:02:15.840512+08:00",
+  "generatedAt": "2026-12-26T16:02:09.618091+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2026-12-26",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -51,10 +51,10 @@
   },
   "performance": {
     "currentMonth": {
-      "newCount": 92,
-      "renewalCount": 92,
-      "actualCheckoutCount": 187,
-      "checkoutRenewalCount": 80
+      "newCount": 93,
+      "renewalCount": 93,
+      "actualCheckoutCount": 189,
+      "checkoutRenewalCount": 81
     },
     "previousMonth": {
       "newCount": 86,
@@ -125,18 +125,18 @@
         "renewalCount": 2,
         "renewalRevenue": 11661.0,
         "otherCount": 2,
-        "actualCheckoutCount": 5,
+        "actualCheckoutCount": 6,
         "reservationCount": 2,
         "reservationRevenue": 1265.0
       },
       {
         "date": "2026-12-26",
-        "newCount": 1,
-        "newRevenue": 888.0,
-        "renewalCount": 3,
-        "renewalRevenue": 3277.4,
+        "newCount": 2,
+        "newRevenue": 1554.0,
+        "renewalCount": 4,
+        "renewalRevenue": 4577.4,
         "otherCount": 0,
-        "actualCheckoutCount": 4,
+        "actualCheckoutCount": 5,
         "reservationCount": 1,
         "reservationRevenue": 777.0
       }
@@ -168,14 +168,14 @@
         "newCount": 8,
         "renewalCount": 6,
         "otherCount": 2,
-        "actualCheckoutCount": 19
+        "actualCheckoutCount": 20
       },
       {
         "name": "北亭研寓项目",
         "newCount": 2,
         "renewalCount": 1,
         "otherCount": 0,
-        "actualCheckoutCount": 6
+        "actualCheckoutCount": 7
       },
       {
         "name": "南亭研寓项目",
@@ -186,10 +186,10 @@
       },
       {
         "name": "公司自持项目",
-        "newCount": 3,
-        "renewalCount": 4,
+        "newCount": 4,
+        "renewalCount": 5,
         "otherCount": 0,
-        "actualCheckoutCount": 14
+        "actualCheckoutCount": 15
       },
       {
         "name": "小筑项目",
@@ -249,17 +249,17 @@
       }
     ],
     "items": {
-      "new": 1,
-      "renewal": 3,
-      "actualCheckout": 4,
+      "new": 2,
+      "renewal": 4,
+      "actualCheckout": 5,
       "reservation": 1
     }
   },
   "today": {
     "date": "2026-12-26",
-    "newCount": 1,
-    "renewalCount": 3,
-    "actualCheckoutCount": 4,
+    "newCount": 2,
+    "renewalCount": 4,
+    "actualCheckoutCount": 5,
     "reservationCount": 1
   }
 }
