@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:02:23.847138+08:00",
+  "generatedAt": "2027-01-01T20:03:04.338189+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2027-01-01",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -52,7 +52,7 @@
   "performance": {
     "currentMonth": {
       "newCount": 5,
-      "renewalCount": 1,
+      "renewalCount": 2,
       "actualCheckoutCount": 10,
       "checkoutRenewalCount": 0
     },
@@ -133,8 +133,8 @@
         "date": "2027-01-01",
         "newCount": 5,
         "newRevenue": 3210.0,
-        "renewalCount": 1,
-        "renewalRevenue": 300.0,
+        "renewalCount": 2,
+        "renewalRevenue": 600.0,
         "otherCount": 0,
         "actualCheckoutCount": 10,
         "reservationCount": 1,
@@ -145,7 +145,7 @@
       {
         "name": "北亭项目",
         "newCount": 12,
-        "renewalCount": 10,
+        "renewalCount": 11,
         "otherCount": 0,
         "actualCheckoutCount": 29
       },
@@ -159,7 +159,7 @@
       {
         "name": "北亭整体项目",
         "newCount": 12,
-        "renewalCount": 10,
+        "renewalCount": 11,
         "otherCount": 0,
         "actualCheckoutCount": 25
       },
@@ -250,7 +250,7 @@
     ],
     "items": {
       "new": 5,
-      "renewal": 1,
+      "renewal": 2,
       "actualCheckout": 10,
       "reservation": 1
     }
@@ -258,7 +258,7 @@
   "today": {
     "date": "2027-01-01",
     "newCount": 5,
-    "renewalCount": 1,
+    "renewalCount": 2,
     "actualCheckoutCount": 10,
     "reservationCount": 1
   }
