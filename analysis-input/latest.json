@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:31:59.737700+08:00",
+  "generatedAt": "2027-01-02T05:02:07.580678+08:00",
   "source": "yuxiaor-server-export",
   "snapshotDate": "2027-01-02",
   "dashboardUrl": "https://gj86fgphr2-create.github.io/housing-operations-dashboard/#operations-brief",
@@ -52,7 +52,7 @@
   "performance": {
     "currentMonth": {
       "newCount": 6,
-      "renewalCount": 3,
+      "renewalCount": 4,
       "actualCheckoutCount": 14,
       "checkoutRenewalCount": 4
     },
@@ -122,8 +122,8 @@
         "date": "2027-01-01",
         "newCount": 6,
         "newRevenue": 9204.0,
-        "renewalCount": 3,
-        "renewalRevenue": 5400.0,
+        "renewalCount": 4,
+        "renewalRevenue": 5599.8,
         "otherCount": 0,
         "actualCheckoutCount": 14,
         "reservationCount": 1,
@@ -194,14 +194,14 @@
       {
         "name": "小筑项目",
         "newCount": 1,
-        "renewalCount": 0,
+        "renewalCount": 1,
         "otherCount": 0,
         "actualCheckoutCount": 6
       },
       {
         "name": "城北小筑A",
         "newCount": 0,
-        "renewalCount": 0,
+        "renewalCount": 1,
         "otherCount": 0,
         "actualCheckoutCount": 2
       },
